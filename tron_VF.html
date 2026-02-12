@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tron</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css">
+    <script src="script_tron_VF.js"></script>
+    <link rel="stylesheet" href="style_tron_VF.css">
+</head>
+<body>
+    <script>console.log("HTML chargé");</script>
+    <canvas id="dessin" width="800" height="590"></canvas>
+    <div id="score">Joueur 1 : 0 __ Joueur 2 : 0 </div>
+    <button id="startbtn">Nouvelle partie</button>
+    <button id="configbtn"> Configurer les touches</button>
+    <div id="configDialog" title="Configuration des touches" style="display: none;">
+            <fieldset>
+                <legend>Joueur 1 / Bleu </legend>
+                <label>Gauche <input type="text" id="j1Gauche" value="Q"></label>
+                <label>Bas <input type="text" id="j1Bas" value="W"></label>
+                <label>Droite <input type="text" id="j1Droite" value="D"></label>
+                <label>Haut <input type="text" id="j1Haut" value="Z"></label>
+                <label>Saut <input type="text" id="j1Saut" value="E"></label>
+            </fieldset>
+            <fieldset>
+                <legend>Joueur 2 / Rouge </legend>
+                <label>Gauche <input type="text" id="j2Gauche" value="O"></label>
+                <label>Bas <input type="text" id="j2Bas" value="K"></label>
+                <label>Droite <input type="text" id="j2Droite" value=";"></label>
+                <label>Haut <input type="text" id="j2Haut" value="M"></label>
+                <label>Saut <input type="text" id="j2Saut" value="L"></label>
+            </fieldset>
+    </div>
+    </body>
+</html>
